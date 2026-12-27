@@ -62,3 +62,4 @@ After the call the sysadmin hits End Call and logs the outcome in the Call Histo
 Skype for Business is a trademark of Microsoft Corporation. Skype For Business Plus is an independent Windows client for connecting to your existing Skype for Business server; it is not affiliated with or endorsed by Microsoft.
 
 <!-- m:98523ae66a -->
+
